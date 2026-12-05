@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#081419"/><stop offset=".6" stop-color="#102429"/><stop offset="1" stop-color="#17353E"/></linearGradient>
+ <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#F2A03D" stop-opacity=".55"/><stop offset=".5" stop-color="#CC4D22" stop-opacity=".18"/><stop offset="1" stop-color="#CC4D22" stop-opacity="0"/></radialGradient>
+ <linearGradient id="outer" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#CC4D22"/><stop offset="1" stop-color="#E5906F"/></linearGradient>
+ <linearGradient id="mid" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F08A2E"/><stop offset="1" stop-color="#F7C25A"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5530"/><stop offset="1" stop-color="#5A341B"/></linearGradient>
+ <filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="1024" height="1024" rx="224" fill="url(#sky)"/><ellipse cx="512" cy="740" rx="360" ry="280" fill="url(#glow)"/><g transform="translate(512 720) scale(1.25) translate(-512 -700)">
+<path fill="url(#outer)" d="M512,300 C560,380 650,440 650,560 C650,652 590,712 512,712 C434,712 374,652 374,560 C374,478 432,446 458,386 C470,428 488,450 502,456 C500,400 494,352 512,300 Z"/>
+<path fill="url(#mid)" d="M512,430 C548,482 590,522 590,592 C590,652 556,694 512,694 C468,694 434,652 434,596 C434,546 468,520 484,480 C494,506 504,516 512,522 C510,490 504,462 512,430 Z"/>
+<path fill="#FFE6A8" d="M512,560 C536,590 554,616 554,646 C554,674 536,694 512,694 C488,694 470,674 470,646 C470,616 488,590 512,560 Z"/></g><line x1="300" y1="830" x2="724" y2="700" stroke="#2E1A0E" stroke-width="88" stroke-linecap="round"/><line x1="300" y1="830" x2="724" y2="700" stroke="url(#wood)" stroke-width="78" stroke-linecap="round"/><line x1="724" y1="830" x2="300" y2="700" stroke="#2E1A0E" stroke-width="88" stroke-linecap="round"/><line x1="724" y1="830" x2="300" y2="700" stroke="url(#wood)" stroke-width="78" stroke-linecap="round"/><circle cx="556" cy="240" r="39.6" fill="#F2A03D" opacity="0.35" filter="url(#blur)"/><circle cx="556" cy="240" r="18" fill="#FFC56B" opacity="1"/><circle cx="600" cy="155" r="30.800000000000004" fill="#F2A03D" opacity="0.2975" filter="url(#blur)"/><circle cx="600" cy="155" r="14" fill="#FFC56B" opacity="0.85"/><circle cx="470" cy="180" r="28.6" fill="#F2A03D" opacity="0.26249999999999996" filter="url(#blur)"/><circle cx="470" cy="180" r="13" fill="#FFC56B" opacity="0.75"/><circle cx="530" cy="90" r="22.0" fill="#F2A03D" opacity="0.21" filter="url(#blur)"/><circle cx="530" cy="90" r="10" fill="#FFC56B" opacity="0.6"/></svg>

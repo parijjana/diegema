@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><title>Diegema campfire icon</title>
+<style>body{font:15px system-ui;margin:24px;background:#e9e7e1;color:#22201C}
+.wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}.card{background:#fff;border-radius:14px;padding:20px}
+.big{width:512px;height:512px;display:block}.bar{display:flex;gap:16px;align-items:flex-end;padding:12px 14px;border-radius:8px;margin-top:10px}
+.light{background:#f3f3f3}.dark{background:#202020;color:#bbb}.sz{display:flex;flex-direction:column;align-items:center;font-size:10px;gap:4px}</style>
+<h1>Diegema: campfire icon, v5 (grass, logs, ground)</h1>
+<p style="color:#666">Teepee logs, fire on top. Flame shaped and shaded with Perlin fBm noise; glow falls off as 1/(1+(d/d0)^2) and lights the logs.</p>
+<div class=wrap><div class=card><img class=big src="campfire_1024.png">
+<div class="bar light" id=l></div><div class="bar dark" id=d></div></div>
+<div class=card><b>Earlier: v4 / v3</b><br><img src="v4/campfire_1024.png" style="width:200px;margin-top:8px"> <img src="v3/campfire_1024.png" style="width:200px"></div><div class=card><b>Full-bleed (iOS / Android)</b><br><img src="campfire_1024_fullbleed.png" style="width:256px;margin-top:8px"></div></div>
+<script>for(const id of ['l','d'])for(const s of [16,24,32,48,64,128])document.getElementById(id).insertAdjacentHTML('beforeend',`<div class=sz><img src="campfire_1024.png" width=${s} height=${s}><span>${s}</span></div>`)</script>

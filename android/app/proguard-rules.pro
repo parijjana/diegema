@@ -12,7 +12,7 @@
 -keep class * extends androidx.work.ListenableWorker { *; }
 -keep class * extends androidx.work.Worker { *; }
 
-# sqlite3 / sqlite3_flutter_libs / drift (native + JNI bindings)
+# sqlite3 / drift (native + JNI bindings)
 -keep class eu.simonbinder.** { *; }
 -keep class org.sqlite.** { *; }
 -keep class org.dartlang.** { *; }

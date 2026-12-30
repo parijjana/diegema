@@ -72,8 +72,8 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
-	<!-- Sync is off in v1 (DIEGEMA_SYNC). mobile_scanner is still linked and
-	     references camera APIs, so Apple (ITMS-90683) wants a purpose string even
+	<!-- Sync is off in v1 (DIEGEMA_SYNC). The libraries file_picker links
+	     (DKImagePickerController, DKCamera) reference camera APIs, so Apple (ITMS-90683) wants a purpose string even
 	     though the camera is never opened. NSLocalNetworkUsageDescription and
 	     NSBonjourServices are gone: nothing advertises or browses on the network
 	     in v1. Restore them (_diegema._tcp) when sync returns in v1.1. -->
